@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GlowUp Store | Toko Kosmetik Cantik</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    
+    <style>
+        :root {
+            --primary-pink: #ff69b4;
+            --soft-pink: #fff0f5;
+            --dark-pink: #d14789;
+            --accent: #ff1493;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            margin: 0;
+            background: var(--soft-pink);
+            color: #333;
+        }
+
+        /* Header Modern */
+        header {
+            background: linear-gradient(135deg, var(--primary-pink), var(--accent));
+            color: white;
+            text-align: center;
+            padding: 60px 20px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 2.5rem;
+            letter-spacing: 2px;
+        }
+
+        /* Navigasi Sticky */
+        nav {
+            background: white;
+            text-align: center;
+            padding: 15px;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+        }
+
+        nav a {
+            margin: 0 15px;
+            text-decoration: none;
+            color: #555;
+            font-weight: 600;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: var(--primary-pink);
+        }
+
+        /* Grid Produk */
+        .container {
+            max-width: 1200px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+
+        .produk {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 25px;
+        }
+
+        /* Card Produk yang Elegan */
+        .card {
+            background: white;
+            border-radius: 20px;
+            padding: 20px;
+            text-align: center;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            border: 1px solid rgba(255, 105, 180, 0.2);
+        }
+
+        .card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 30px rgba(255, 105, 180, 0.2);
+        }
+
+        .card img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            border-radius: 15px;
+            margin-bottom: 15px;
+        }
+
+        .card h3 {
+            font-size: 1.2rem;
+            margin: 10px 0;
+        }
+
+        .price {
+            color: var(--dark-pink);
+            font-weight: bold;
+            font-size: 1.1rem;
+            margin-bottom: 15px;
+        }
+
+        /* Tombol Animasi */
+        button {
+            background: var(--primary-pink);
+            border: none;
+            color: white;
+            padding: 12px 25px;
+            border-radius: 25px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s;
+            width: 100%;
+        }
+
+        button:hover {
+            background: var(--accent);
+            box-shadow: 0 5px 15px rgba(255, 20, 147, 0.4);
+        }
+
+        footer {
+            text-align: center;
+            padding: 40px;
+            background: #333;
+            color: white;
+            margin-top: 50px;
+        }
+
+        /* Responsive Label */
+        .badge {
+            background: #ffecf2;
+            color: var(--accent);
+            padding: 5px 10px;
+            border-radius: 5px;
+            font-size: 0.8rem;
+            display: inline-block;
+            margin-bottom: 10px;
+        }
+
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>GlowUp Store</h1>
+    <p>Pancarkan Cantikmu dengan Produk Terbaik</p>
+</header>
+
+<nav>
+    <a href="#">Beranda</a>
+    <a href="#">Koleksi Terbaru</a>
+    <a href="#">Promo</a>
+    <a href="#">Kontak</a>
+</nav>
+
+<div class="container">
+    <section class="produk">
+
+        <div class="card">
+            <span class="badge">Terlaris</span>
+            <img src="https://images.unsplash.com/photo-1586776977607-310e9c725c37?auto=format&fit=crop&q=80&w=400" alt="Lipstik">
+            <h3>Lipstik Velvet Matte</h3>
+            <p class="price">Rp 75.000</p>
+            <button onclick="beliProduk('Lipstik Velvet Matte')">Tambah ke Keranjang</button>
+        </div>
+
+        <div class="card">
+            <span class="badge">New Arrival</span>
+            <img src="https://images.unsplash.com/photo-1631730359585-38a4935cbec4?auto=format&fit=crop&q=80&w=400" alt="Foundation">
+            <h3>Foundation Silk Glow</h3>
+            <p class="price">Rp 120.000</p>
+            <button onclick="beliProduk('Foundation Silk Glow')">Tambah ke Keranjang</button>
+        </div>
+
+        <div class="card">
+            <span class="badge">Skincare</span>
+            <img src="https://images.unsplash.com/photo-1620916566398-39f1143ab7be?auto=format&fit=crop&q=80&w=400" alt="Serum">
+            <h3>Brightening Serum</h3>
+            <p class="price">Rp 150.000</p>
+            <button onclick="beliProduk('Brightening Serum')">Tambah ke Keranjang</button>
+        </div>
+
+        <div class="card">
+            <span class="badge">Daily Use</span>
+            <img src="https://images.unsplash.com/photo-1556228578-0d85b1a4d571?auto=format&fit=crop&q=80&w=400" alt="Facial Wash">
+            <h3>Gentle Facial Wash</h3>
+            <p class="price">Rp 65.000</p>
+            <button onclick="beliProduk('Gentle Facial Wash')">Tambah ke Keranjang</button>
+        </div>
+
+    </section>
+</div>
+
+<footer>
+    <p>&copy; 2026 <strong>GlowUp Store</strong>. All Rights Reserved.</p>
+</footer>
+
+<script>
+    function beliProduk(nama) {
+        alert("✨ " + nama + " ✨\nBerhasil ditambahkan ke keranjang belanja Anda!");
+    }
+</script>
+
+</body>
+</html>
